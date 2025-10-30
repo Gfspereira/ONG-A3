@@ -1,0 +1,32 @@
+:root {
+  /* 🎨 Paleta de Cores (8 cores mín.) */
+  --cor-primaria: #004aad;
+  --cor-primaria-escura: #00337a;
+  --cor-secundaria: #ffb703;
+  --cor-secundaria-escura: #e09a00;
+  --cor-neutra-clara: #fafafa;
+  --cor-neutra-media: #cccccc;
+  --cor-neutra-escura: #222;
+  --cor-sucesso: #28a745;
+  --cor-erro: #dc3545;
+
+  /* 🧱 Tipografia (hierarquia) */
+  --fonte-principal: "Segoe UI", Roboto, sans-serif;
+  --tamanho-h1: 2rem;
+  --tamanho-h2: 1.75rem;
+  --tamanho-h3: 1.5rem;
+  --tamanho-texto: 1rem;
+  --tamanho-legenda: 0.875rem;
+
+  /* 📏 Espaçamentos (modular 8px) */
+  --espaco-1: 8px;
+  --espaco-2: 16px;
+  --espaco-3: 24px;
+  --espaco-4: 32px;
+  --espaco-5: 48px;
+  --espaco-6: 64px;
+
+  /* 💫 Bordas e sombras */
+  --borda-radius: 6px;
+  --sombra-suave: 0 2px 6px rgba(0,0,0,0.1);
+}

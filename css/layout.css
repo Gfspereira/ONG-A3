@@ -1,0 +1,71 @@
+/* GRID 12 COLUNAS */
+.container {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--espaco-2);
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: var(--espaco-3);
+}
+
+.col-12 { grid-column: span 12; }
+.col-6  { grid-column: span 6; }
+.col-4  { grid-column: span 4; }
+.col-3  { grid-column: span 3; }
+
+/* FLEXBOX */
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* CABEÇALHO */
+header {
+  background: var(--cor-primaria);
+  color: white;
+  padding: var(--espaco-2);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: var(--espaco-2);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: var(--espaco-1) var(--espaco-2);
+  border-radius: var(--borda-radius);
+}
+
+nav a:hover {
+  background: var(--cor-primaria-escura);
+}
+
+/* MENU MOBILE */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: var(--cor-primaria);
+    padding: var(--espaco-2);
+  }
+  nav ul.ativo {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
